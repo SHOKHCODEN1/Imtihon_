@@ -1,0 +1,23 @@
+
+{% extends 'base.html' %}
+
+
+{% load static %}
+
+{% block content %}
+
+
+<h1 style="font-size: 36px;">Nomi:{{ new.title }}</h1>
+<h2 style="font-size: 36px;">Modeli:{{ new.model }}</h2>
+<h2 style="font-size: 36px;">ram:{{ new.protsessor }}</h2>
+<h2 style="font-size: 36px;">SSD:{{ new.ram }}</h2>
+<h2 style="font-size: 36px;">ekran hajmi:{{ new.ekran_hajmi }}</h2>
+<h2 style="font-size: 36px;">Bateriya quvati:{{ new.bateriya_quvati }}</h2>
+<h2 style="font-size: 36px;">Narx:{{ new.narx }}</h2>
+
+
+<img style="margin: auto; width: 800px; height: 500px;"  src="{{ new.img.url }}" width="100% ">
+<div style="display: flex; align-items: center; justify-content: space-between; margin: 10px 45px;">
+</div>
+
+{% endblock content %}

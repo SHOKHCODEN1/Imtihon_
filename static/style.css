@@ -310,9 +310,6 @@ a:hover {
   color: var(--dark-color);
 }
 
-a.light {
-  color: var(--light-color);
-}
 
 a:hover.light {
   color: var(--light-color);
